@@ -1,0 +1,13 @@
+.. GHC Users Guide documentation master file
+
+
+Welcome to the GHC Users Guide
+==============================
+
+Contents:
+
+.. toctree::
+   :maxdepth: 4
+   :numbered:
+
+   Page1
