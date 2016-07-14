@@ -4,10 +4,10 @@
 Welcome to the GHC Users Guide
 ==============================
 
-Contents:
+Check out this `relative link`_.
 
-.. toctree::
-   :maxdepth: 4
-   :numbered:
+.. _relative link: Page1
 
-   Page1
+Sec2
+===
+
