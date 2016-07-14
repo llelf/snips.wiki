@@ -11,7 +11,7 @@ Check out this `relative link`_.
 Sec2
 ====
 
-boo! `<Page1>`_
+boo! `p1-sec1 <Page1#section-1>`_
 
 
 
